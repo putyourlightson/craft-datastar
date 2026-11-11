@@ -1,5 +1,9 @@
 # Release Notes for Datastar
 
+## 1.0.5 - 2026-11-11
+
+- The plugin now includes Datastar [1.0.5](https://github.com/starfederation/datastar/releases/tag/v1.0.5).
+
 ## 1.0.4 - 2026-10-10
 
 - The plugin now includes Datastar [1.0.4](https://github.com/starfederation/datastar/releases/tag/v1.0.4).
