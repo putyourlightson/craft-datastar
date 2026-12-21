@@ -21,20 +21,22 @@ Use-cases:
 
 Learn more and read the documentation at [putyourlightson.com/plugins/datastar »](https://putyourlightson.com/plugins/datastar)
 
+See the [upgrade guide](UPGRADE.md) when upgrading from Datastar 1.
+
 ## License
 
 This plugin is licensed for free under the MIT License.
 
 ## Requirements
 
-This plugin requires [Craft CMS](https://craftcms.com/) 5.4.0 or later.
+This plugin requires [Craft CMS](https://craftcms.com/) 6.0.0 and PHP 8.5 or later.
 
 ## Installation
 
 To install the plugin, search for “Datastar” in the Craft Plugin Store, or install manually using composer.
 
 ```shell
-composer require putyourlightson/craft-datastar:^1.0.0
+composer require putyourlightson/craft-datastar:^2.0.0
 ```
 
 ---

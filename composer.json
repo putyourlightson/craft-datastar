@@ -1,23 +1,21 @@
 {
   "name": "putyourlightson/craft-datastar",
   "description": "A reactive hypermedia framework for Craft.",
-  "version": "1.0.5",
+  "version": "2.0.0-beta.1",
   "type": "craft-plugin",
   "license": "mit",
   "require": {
-    "php": "^8.2",
-    "craftcms/cms": "^5.4",
-    "putyourlightson/craft-datastar-module": "1.0.5"
+    "php": "^8.5",
+    "craftcms/cms": "^6.0.0-beta.1",
+    "putyourlightson/craft-datastar-module": "2.0.0-beta.1"
   },
   "require-dev": {
     "craftcms/ecs": "dev-main",
-    "craftcms/phpstan": "dev-main",
-    "nystudio107/craft-autocomplete": "^1.12",
     "phpstan/phpstan": "^2.0"
   },
   "autoload": {
     "psr-4": {
-      "putyourlightson\\datastar\\plugin\\": "src/"
+      "PutYourLightsOn\\Datastar\\Plugin\\": "src/"
     }
   },
   "extra": {
@@ -27,7 +25,7 @@
     "developerUrl": "https://putyourlightson.com/",
     "documentationUrl": "https://putyourlightson.com/plugins/datastar",
     "changelogUrl": "https://raw.githubusercontent.com/putyourlightson/craft-datastar/develop/CHANGELOG.md",
-    "class": "putyourlightson\\datastar\\plugin\\Plugin"
+    "class": "PutYourLightsOn\\Datastar\\Plugin\\Datastar"
   },
   "scripts": {
     "check-cs": "ecs check --ansi",
@@ -37,14 +35,9 @@
   "config": {
     "allow-plugins": {
       "craftcms/plugin-installer": true,
-      "pestphp/pest-plugin": true,
-      "yiisoft/yii2-composer": true
+      "pestphp/pest-plugin": true
     },
     "optimize-autoloader": true,
-    "platform": {
-      "php": "8.2"
-    },
-    "platform-check": false,
     "sort-packages": true
   },
   "minimum-stability": "beta",
