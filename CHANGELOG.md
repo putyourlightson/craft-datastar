@@ -1,5 +1,13 @@
 # Release Notes for Datastar
 
+## 1.0.6 - 2026-12-30
+
+> [!NOTE]
+> After updating, clear any page caches that contain Datastar requests so their signatures are regenerated.
+
+- Added support for `QUERY` requests via `datastar.query()`.
+- Fixed a [high-severity](https://github.com/craftcms/cms/security/policy#severity--remediation) vulnerability affecting the signing of Datastar requests. (GHSA-cjwj-p77r-xm2g)
+
 ## 1.0.5 - 2026-11-11
 
 - The plugin now includes Datastar [1.0.5](https://github.com/starfederation/datastar/releases/tag/v1.0.5).
